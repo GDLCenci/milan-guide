@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Milan, December 2–3</title>
+<meta name="description" content="A short Milan itinerary from the Hyatt Centric Milan Centrale, with dinner at Giacomo Arengario.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#E8EBEE;
+  --map-bg:#F4F5F7;
+  --ink:#16202E;
+  --muted:#566273;
+  --hair:#C7CED6;
+  --park:#D2E3CB;
+  --m2:#1E9A4B;
+  --m3:#F2B300;
+  --campari:#C21A2E;
+  --font:"Schibsted Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#10151C;
+    --map-bg:#161D26;
+    --ink:#E7ECF2;
+    --muted:#95A2B2;
+    --hair:#2C3744;
+    --park:#1D3425;
+    --m2:#2DB45E;
+    --m3:#F5C02A;
+    --campari:#E2414F;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10151C;
+  --map-bg:#161D26;
+  --ink:#E7ECF2;
+  --muted:#95A2B2;
+  --hair:#2C3744;
+  --park:#1D3425;
+  --m2:#2DB45E;
+  --m3:#F5C02A;
+  --campari:#E2414F;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 48px}
+
+.intro{padding:40px 0 18px;max-width:42rem}
+h1{font-size:clamp(2.7rem,12vw,5.2rem);line-height:.92;font-weight:900;letter-spacing:-.04em;margin:0 0 16px}
+.lede{color:var(--muted);margin:0;max-width:34rem}
+
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:12px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tab{appearance:none;-webkit-appearance:none;border:1.5px solid var(--hair);background:transparent;color:var(--ink);text-align:left;padding:10px 14px;border-radius:14px;font:inherit;cursor:pointer}
+.tab b{display:block;font-weight:800;font-size:1rem;line-height:1.25}
+.tab span{display:block;font-size:.85rem;color:var(--muted);line-height:1.3}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tab[aria-selected="true"] span{color:var(--bg);opacity:.75}
+.tab:focus-visible,.vbtn:focus-visible,a:focus-visible{outline:3px solid var(--m3);outline-offset:2px}
+
+.choice{margin:4px 0 18px}
+.choice[hidden]{display:none}
+.choice-q{font-weight:800;margin:0 0 8px}
+.vbtns{display:flex;flex-wrap:wrap;gap:8px}
+.vbtn{appearance:none;-webkit-appearance:none;display:flex;align-items:center;gap:8px;border:1.5px solid var(--hair);background:transparent;color:var(--ink);font:inherit;font-size:.95rem;font-weight:700;padding:8px 16px 8px 12px;border-radius:999px;cursor:pointer}
+.vbtn::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid var(--muted);flex:none}
+.vbtn[aria-pressed="true"]{border-color:var(--ink)}
+.vbtn[aria-pressed="true"]::before{border-color:var(--ink);background:var(--ink);box-shadow:inset 0 0 0 2px var(--bg)}
+.vnote{color:var(--muted);font-size:.95rem;margin:8px 0 0;max-width:40rem}
+
+.layout{display:grid;gap:28px;margin-top:6px}
+.map{width:100%;height:auto;display:block;background:var(--map-bg);border-radius:20px;border:1px solid var(--hair)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.85rem;color:var(--muted);margin:10px 0 0;padding:0 4px;list-style:none}
+.legend li{display:flex;align-items:center;gap:7px}
+.legend svg{flex:none}
+.sketch{font-size:.8rem;color:var(--muted);margin:6px 4px 0}
+
+.map .park{fill:var(--park)}
+.map .base{fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.3}
+.map .route{fill:none;stroke-width:14;stroke-linecap:round;stroke-linejoin:round}
+.map .m2{stroke:var(--m2)}
+.map .m3{stroke:var(--m3)}
+.map .x{stroke:var(--ink)}
+.map .walk{fill:none;stroke:var(--ink);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0 15}
+.map .eve{fill:none;stroke:var(--campari);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0 15}
+.map .st{fill:var(--map-bg);stroke-width:5}
+.map .stb{fill:var(--map-bg);stroke-width:7}
+.map .lbl{font-size:34px;font-weight:700;fill:var(--ink);paint-order:stroke;stroke:var(--map-bg);stroke-width:9px;stroke-linejoin:round}
+.map .lbl.red{fill:var(--campari)}
+.map .slbl{font-size:26px;font-weight:500;fill:var(--muted);paint-order:stroke;stroke:var(--map-bg);stroke-width:8px;stroke-linejoin:round}
+.map .mk{fill:var(--ink)}
+.map .mk-red{fill:var(--campari)}
+.map .mk-n{fill:var(--map-bg);font-size:26px;font-weight:800;text-anchor:middle}
+.map .mk-n.on-red{fill:#fff}
+.map .mk-h{fill:var(--map-bg);stroke:var(--ink);stroke-width:5}
+.map .mk-hn{fill:var(--ink);font-size:24px;font-weight:900;text-anchor:middle}
+.map .mk-opt{fill:var(--map-bg);stroke:var(--ink);stroke-width:5;stroke-dasharray:7 6}
+
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:14px}
+.rail{position:relative;display:flex;justify-content:center;align-items:flex-start}
+.rail::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;transform:translateX(-50%);background:var(--hair)}
+.timeline li:first-child .rail::before{top:24px}
+.timeline li:last-child .rail::before{bottom:auto;height:24px}
+.leg .rail::before{width:8px;border-radius:4px}
+.leg.m2 .rail::before{background:var(--m2)}
+.leg.m3 .rail::before{background:var(--m3)}
+.leg.walk .rail::before{width:7px;border-radius:0;background:radial-gradient(circle,var(--ink) 2.6px,transparent 3.1px) center 3px/7px 13px repeat-y}
+.leg.eve .rail::before{width:7px;border-radius:0;background:radial-gradient(circle,var(--campari) 2.6px,transparent 3.1px) center 3px/7px 13px repeat-y}
+.leg.taxi .rail::before{width:4px;border-radius:0;background:repeating-linear-gradient(to bottom,var(--campari) 0 10px,transparent 10px 18px)}
+.mk-t{position:relative;z-index:1;margin-top:4px;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:1rem;font-variant-numeric:tabular-nums}
+.mk-t.h{border-radius:11px;background:var(--bg);color:var(--ink);border:3px solid var(--ink);font-weight:900}
+.mk-t.red{background:var(--campari);color:#fff}
+.stop .body{padding:6px 0 22px;min-width:0}
+.leg .body{padding:2px 0 22px;color:var(--muted);font-size:.95rem;min-width:0}
+.time{font-variant-numeric:tabular-nums;font-weight:700;font-size:.9rem;color:var(--muted);margin:0 0 2px}
+.stop h3{margin:0 0 4px;font-size:1.25rem;line-height:1.2;font-weight:800;letter-spacing:-.01em}
+.stop h3 a,.opt h4 a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--hair)}
+.stop h3 a:hover,.opt h4 a:hover{text-decoration-color:currentColor}
+.note{margin:0;max-width:36rem}
+.note + .note{margin-top:8px}
+.dress{margin:10px 0 0;max-width:36rem;padding:10px 14px;border-left:4px solid var(--campari);background:var(--map-bg);border-radius:0 10px 10px 0}
+.dress b{display:block;font-weight:800}
+.how{margin:0;max-width:36rem}
+.how strong{color:var(--ink);font-variant-numeric:tabular-nums}
+.badge{display:inline-block;font-weight:800;font-size:.75rem;line-height:1.5;padding:1px 7px;border-radius:6px;margin-right:7px;vertical-align:1px}
+.badge.m2{background:var(--m2);color:#fff}
+.badge.m3{background:var(--m3);color:#1A1A1A}
+.badge.taxi{background:var(--campari);color:#fff}
+.dir{display:inline-block;margin-top:6px;font-weight:700;color:var(--ink);font-size:.9rem;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--hair)}
+.dir:hover{text-decoration-color:currentColor}
+
+.options{margin-top:6px;padding-top:20px;border-top:1.5px solid var(--hair)}
+.options h3{font-size:1.1rem;font-weight:800;margin:0 0 14px}
+.opt{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:14px;margin-bottom:16px}
+.ring{width:32px;height:32px;border-radius:50%;border:3px dashed var(--ink);justify-self:center;margin-top:2px}
+.opt h4{margin:0 0 2px;font-size:1.05rem;font-weight:800}
+.opt p{margin:0;max-width:36rem}
+
+.tips{margin-top:44px;max-width:44rem}
+.tips h2{font-size:1.6rem;font-weight:900;letter-spacing:-.025em;margin:0 0 12px}
+.tips ul{margin:0;padding-left:1.15rem}
+.tips li{margin-bottom:10px}
+.tips li::marker{color:var(--muted)}
+footer{color:var(--muted);font-size:.85rem;margin-top:36px}
+
+@media (max-width:600px){
+  .mapcol{margin:0 -20px}
+  .map{border-radius:0;border-left:0;border-right:0}
+  .legend,.sketch{padding:0 20px;margin-left:0;margin-right:0}
+}
+@media (min-width:960px){
+  .layout{grid-template-columns:minmax(0,520px) minmax(0,1fr);align-items:start;gap:52px}
+  .mapcol{position:sticky;top:calc(env(safe-area-inset-top,0px) + 96px)}
+  .map .lbl{font-size:28px}
+  .map .slbl{font-size:22px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="intro">
+    <h1>Milan, December 2–3</h1>
+    <p class="lede">Your plan from the Hyatt Centric, with dinner at Giacomo Arengario on Wednesday. Tap any place to open it in Google Maps.</p>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Choose a day">
+    <button class="tab" role="tab" data-tab="dec-2"><b>Wednesday, Dec 2</b><span>Afternoon and dinner</span></button>
+    <button class="tab" role="tab" data-tab="dec-3"><b>Thursday, Dec 3</b><span>Morning, then the train</span></button>
+  </nav>
+
+  <div class="choice" id="choice" hidden>
+    <p class="choice-q">How do you want to handle dinner?</p>
+    <div class="vbtns">
+      <button class="vbtn" data-key="dec-2">Change at the hotel</button>
+      <button class="vbtn" data-key="dec-2-out">Stay out until dinner</button>
+    </div>
+    <p class="vnote" id="vnote"></p>
+  </div>
+
+  <main class="layout">
+    <div class="mapcol">
+      <svg class="map" id="map" role="img" xmlns="http://www.w3.org/2000/svg"></svg>
+      <ul class="legend" id="legend"></ul>
+      <p class="sketch">The map is a sketch, not to scale.</p>
+    </div>
+    <section aria-live="polite">
+      <ol class="timeline" id="timeline"></ol>
+      <div id="options"></div>
+    </section>
+  </main>
+
+  <section class="tips">
+    <h2>Good to know</h2>
+    <ul>
+      <li>On the metro, tap a contactless card or phone at the gate going in and again coming out. Each person needs their own card or phone.</li>
+      <li>Buy Duomo tickets that include the terraces at <a href="https://www.duomomilano.it/" target="_blank" rel="noopener">duomomilano.it</a>, choosing the lift or the stairs. The Duomo Museum is closed on Wednesdays, so there’s no need for a ticket that includes it.</li>
+      <li>For taxis, the itTaxi and FREENOW apps both work in Milan, or ask any hotel or restaurant to call one.</li>
+      <li>The Christmas market is set up in Piazza del Duomo, so expect crowds around the square in the evening.</li>
+      <li>It gets cold up on the terraces after sunset, so bring gloves and a warm layer.</li>
+    </ul>
+  </section>
+
+  <footer>Have a wonderful stay in Milan.</footer>
+</div>
+
+<script>
+(function(){
+  var enc = encodeURIComponent;
+  function gmS(q){ return 'https://www.google.com/maps/search/?api=1&query=' + enc(q); }
+  function gmD(o, d, m){ return 'https://www.google.com/maps/dir/?api=1&origin=' + enc(o) + '&destination=' + enc(d) + '&travelmode=' + m; }
+  function attr(s){ return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;'); }
+
+  var HOTEL = 'Hyatt Centric Milan Centrale';
+  var GIACOMO = 'Giacomo Arengario, Via Guglielmo Marconi 1, Milano';
+  var COVA = 'Cova Montenapoleone, Milano';
+  var BRERA = 'Via Fiori Chiari, Milano';
+  var NOMBRA = "N'Ombra de Vin, Via San Marco 2, Milano";
+  var GALLERIA = 'Galleria Vittorio Emanuele II, Milano';
+  var SCALA = 'Teatro alla Scala, Milano';
+
+  var P = {
+    hotel:[45.48424, 9.19869],
+    centraleM:[45.48469, 9.20274],
+    milanoCentrale:[45.48714, 9.20482],
+    gioia:[45.48463, 9.19523],
+    garibaldi:[45.48351, 9.18672],
+    moscova:[45.47750, 9.18471],
+    lanza:[45.47197, 9.18273],
+    cadorna:[45.46821, 9.17589],
+    repubblica:[45.47970, 9.19770],
+    turati:[45.47455, 9.19481],
+    montenapoleone:[45.47028, 9.19249],
+    duomo:[45.46410, 9.19193],
+    corso:[45.46520, 9.19400],
+    sanBabila:[45.46640, 9.19800],
+    monteE:[45.46760, 9.19720],
+    cova:[45.46817, 9.19546],
+    manzoni:[45.46970, 9.19280],
+    montePieta:[45.47030, 9.19000],
+    viaBrera:[45.47150, 9.18780],
+    brera:[45.47200, 9.18563],
+    nombra:[45.47351, 9.18803],
+    verdi:[45.46950, 9.18930],
+    scala:[45.46740, 9.18955],
+    sanFedele:[45.46690, 9.19110],
+    piazza:[45.46480, 9.19120],
+    galleria:[45.46610, 9.18994],
+    giacomo:[45.46360, 9.19031],
+    castello:[45.47048, 9.17933],
+    arco:[45.47569, 9.17245],
+    cenacolo:[45.46619, 9.17060],
+    gae:[45.48560, 9.19000]
+  };
+  var M2 = ['cadorna','lanza','moscova','garibaldi','gioia','centraleM'];
+  var M3 = ['centraleM','repubblica','turati','montenapoleone','duomo'];
+  var PARK = [[45.4722,9.1792],[45.4748,9.1778],[45.4764,9.1752],[45.4762,9.1729],[45.4750,9.1719],[45.4733,9.1726],[45.4712,9.1752],[45.4706,9.1776]];
+
+  var DRESS = '<div class="dress"><b>Dress code</b>There’s no official one, but it’s an elegant room. Go for smart evening wear: a jacket is a good idea for men, and leave sneakers and sportswear at the hotel.</div>';
+
+  var D2_BOUNDS = ['hotel','centraleM','gioia','duomo','galleria','scala','brera','lanza','giacomo','nombra','sanBabila'];
+  var D2_STATIONS = {
+    centraleM:{lp:'e', name:'Centrale'},
+    gioia:{lp:'n', name:'Gioia'},
+    garibaldi:{lp:'n', name:'Garibaldi'},
+    moscova:{lp:'w', name:'Moscova'},
+    repubblica:{lp:'e', name:'Repubblica'},
+    turati:{lp:'e', name:'Turati'}
+  };
+  var AFTERNOON_WALK = ['duomo','corso','sanBabila','monteE','cova','manzoni','montePieta','viaBrera','brera'];
+
+  function afternoon(firstNote){
+    return [
+      {t:'stop', kind:'h', time:'3:00 PM', name:'Hyatt Centric Milan Centrale', q:HOTEL, note:firstNote},
+      {t:'leg', mode:'m3', time:'3:45 PM', text:'Yellow line M3 from Centrale to Duomo: 4 stops, direction San Donato. The station is a 5-minute walk from the hotel.', dir:gmD(HOTEL, 'Duomo di Milano', 'transit')},
+      {t:'stop', n:1, time:'4:00 PM', name:'Duomo rooftop terraces', q:'Duomo di Milano', note:'Book the 4:00 PM slot online. The sun sets around 4:40, so you’ll be up among the spires as the light goes. Afterwards, see the cathedral inside (last entry 6:10 PM). Shoulders and knees should be covered.'},
+      {t:'leg', mode:'walk', text:'10-minute walk along Corso Vittorio Emanuele to San Babila, then into Via Montenapoleone', dir:gmD('Duomo di Milano', COVA, 'walking')},
+      {t:'stop', n:2, time:'5:45 PM', name:'Via Montenapoleone', q:COVA, note:'Milan’s most elegant shopping street. Warm up at Cova, at No. 8, a pastry café open since 1817: the hot chocolate is the move. It’s open until 8:30 PM.'},
+      {t:'leg', mode:'walk', text:'10-minute walk across Via Manzoni and along Via Monte di Pietà into Brera', dir:gmD(COVA, BRERA, 'walking')},
+      {t:'stop', n:3, time:'6:45 PM', name:'Brera', q:BRERA, note:'Wander Via Brera and Via Fiori Chiari: cobbled lanes, small shops and cafés.'}
+    ];
+  }
+
+  function afterDinner(nG, nS){
+    return [
+      {t:'leg', mode:'eve', text:'2-minute walk across Piazza del Duomo', dir:gmD(GIACOMO, GALLERIA, 'walking')},
+      {t:'stop', n:nG, kind:'red', time:'Around 11:00 PM', name:'Galleria Vittorio Emanuele II', q:GALLERIA, note:'Open all night, and at its most beautiful when it’s quiet. Find the mosaic bull under the glass dome and spin on your heel for luck.'},
+      {t:'leg', mode:'eve', text:'Walk out the far end of the Galleria'},
+      {t:'stop', n:nS, kind:'red', name:'Teatro alla Scala', q:SCALA, note:'Milan’s opera house, lit up across the square.'},
+      {t:'leg', mode:'taxi', text:'Taxi back to the hotel, about 15 minutes.', dir:gmD(SCALA, HOTEL, 'driving')},
+      {t:'stop', kind:'h', name:'Back at the hotel', q:HOTEL, note:'Good night.'}
+    ];
+  }
+
+  var DAYS = {
+    'dec-2': {
+      tab:'dec-2',
+      vnote:'Back at the hotel around 7:30 to rest and change, then a taxi to dinner.',
+      aria:'Map of Wednesday with a stop at the hotel: metro to the Duomo, a walk along Via Montenapoleone to Brera, the metro back from Lanza, then dinner by the Duomo and a walk through the Galleria to La Scala.',
+      pad:{l:170, r:200, t:90, b:70},
+      bounds:D2_BOUNDS,
+      board:['lanza','centraleM'],
+      stations:Object.assign({lanza:{lp:'w', name:'Lanza'}}, D2_STATIONS),
+      routes:[
+        {mode:'walk', pts:['hotel','centraleM']},
+        {mode:'m3', pts:M3},
+        {mode:'walk', pts:AFTERNOON_WALK.concat(['lanza'])},
+        {mode:'m2', pts:['lanza','moscova','garibaldi','gioia','centraleM']},
+        {mode:'eve', pts:['giacomo','piazza','galleria','scala']}
+      ],
+      markers:[
+        {at:'hotel', kind:'hotel', lp:'s', label:'Hyatt Centric'},
+        {at:'duomo', n:1, lp:'e', label:'Duomo'},
+        {at:'cova', n:2, lp:'e', label:'Montenapoleone'},
+        {at:'brera', n:3, lp:'s', label:'Brera'},
+        {at:'giacomo', n:4, kind:'red', lp:'w', label:'Giacomo Arengario'},
+        {at:'galleria', n:5, kind:'red', lp:'w', label:'Galleria'},
+        {at:'scala', n:6, kind:'red', lp:'w', label:'La Scala'}
+      ],
+      legend:['m3','m2','walk','red'],
+      items: afternoon('Check in and take a breather.').concat([
+        {t:'leg', mode:'m2', time:'7:15 PM', text:'Green line M2 from Lanza to Centrale: 4 stops, direction Gessate or Cologno Nord. Lanza is a 3-minute walk from Via Fiori Chiari.', dir:gmD(BRERA, HOTEL, 'transit')},
+        {t:'stop', kind:'h', time:'7:30 PM', name:'Back at the hotel', q:HOTEL, note:'Rest and change for dinner.'},
+        {t:'leg', mode:'taxi', time:'9:00 PM', text:'Taxi to Via Guglielmo Marconi 1, by Piazza del Duomo: about 15 minutes. The front desk can call one for you.', dir:gmD(HOTEL, GIACOMO, 'driving')},
+        {t:'stop', n:4, kind:'red', time:'9:30 PM', name:'Dinner at Giacomo Arengario', q:GIACOMO, note:'The entrance is at Via Guglielmo Marconi 1. The restaurant is on the third floor of the Museo del Novecento, looking straight at the Duomo.', extra:DRESS}
+      ]).concat(afterDinner(5, 6))
+    },
+    'dec-2-out': {
+      tab:'dec-2',
+      vnote:'Dress for dinner before you head out, with warm places to stop along the way.',
+      aria:'Map of Wednesday staying out: metro to the Duomo, a walk along Via Montenapoleone to Brera for aperitivo, a walk back to dinner by the Duomo, then the Galleria and La Scala.',
+      pad:{l:170, r:200, t:90, b:70},
+      bounds:D2_BOUNDS,
+      board:['centraleM'],
+      stations:D2_STATIONS,
+      routes:[
+        {mode:'walk', pts:['hotel','centraleM']},
+        {mode:'m3', pts:M3},
+        {mode:'walk', pts:AFTERNOON_WALK.concat(['nombra','viaBrera','verdi','scala','sanFedele','piazza','giacomo'])},
+        {mode:'eve', pts:['giacomo','piazza','galleria','scala']}
+      ],
+      markers:[
+        {at:'hotel', kind:'hotel', lp:'s', label:'Hyatt Centric'},
+        {at:'duomo', n:1, lp:'e', label:'Duomo'},
+        {at:'cova', n:2, lp:'e', label:'Montenapoleone'},
+        {at:'brera', n:3, lp:'s', label:'Brera'},
+        {at:'nombra', n:4, lp:'e', label:'N’Ombra de Vin'},
+        {at:'giacomo', n:5, kind:'red', lp:'w', label:'Giacomo Arengario'},
+        {at:'galleria', n:6, kind:'red', lp:'w', label:'Galleria'},
+        {at:'scala', n:7, kind:'red', lp:'w', label:'La Scala'}
+      ],
+      legend:['m3','walk','red'],
+      items: afternoon('Check in and change for dinner now, so you can stay out until 9:30. Pick smart shoes you can walk in: there are stairs on the Duomo terraces.').concat([
+        {t:'leg', mode:'walk', text:'5-minute walk up Via Brera to Via San Marco', dir:gmD(BRERA, NOMBRA, 'walking')},
+        {t:'stop', n:4, time:'7:15 PM', name:'Aperitivo at N’Ombra de Vin', q:NOMBRA, note:'A wine bar with a huge cellar downstairs, open late. For something more casual, Bar Jamaica on Via Brera has been an artists’ hangout since 1911.'},
+        {t:'leg', mode:'walk', time:'8:50 PM', text:'20-minute walk past La Scala to Piazza del Duomo, or a short taxi ride. With time to spare, warm up on the top floor of the Rinascente department store, which looks onto the Duomo’s spires (open until 10 PM).', dir:gmD(NOMBRA, GIACOMO, 'walking')},
+        {t:'stop', n:5, kind:'red', time:'9:30 PM', name:'Dinner at Giacomo Arengario', q:GIACOMO, note:'The entrance is at Via Guglielmo Marconi 1. The restaurant is on the third floor of the Museo del Novecento, looking straight at the Duomo.', extra:DRESS}
+      ]).concat(afterDinner(6, 7))
+    },
+    'dec-3': {
+      tab:'dec-3',
+      aria:'Map of Thursday’s route: metro from the hotel to Lanza, a walk past Castello Sforzesco through Parco Sempione to the Arco della Pace, the metro back from Cadorna, then the walk to Milano Centrale.',
+      pad:{l:130, r:320, t:90, b:90},
+      bounds:['hotel','centraleM','milanoCentrale','lanza','castello','arco','cadorna','cenacolo','gae'],
+      board:['lanza','cadorna','centraleM'],
+      stations:{
+        lanza:{lp:'n', name:'Lanza'},
+        cadorna:{lp:'w', name:'Cadorna'}
+      },
+      routes:[
+        {mode:'walk', pts:['hotel','centraleM']},
+        {mode:'m2', pts:['centraleM','gioia','garibaldi','moscova','lanza','cadorna']},
+        {mode:'walk', pts:['lanza','castello',[45.4733,9.1760],'arco','cadorna']},
+        {mode:'walk', pts:['hotel','milanoCentrale']}
+      ],
+      markers:[
+        {at:'hotel', kind:'hotel', lp:'s', label:'Hyatt Centric'},
+        {at:'castello', n:1, lp:'e', label:'Castello'},
+        {at:'arco', n:2, lp:'n', label:'Arco della Pace'},
+        {at:'milanoCentrale', n:3, lp:'e', label:'Milano Centrale'},
+        {at:'cenacolo', kind:'opt', lp:'e', label:'Last Supper'},
+        {at:'gae', kind:'opt', lp:'w', label:'Porta Nuova'}
+      ],
+      legend:['m2','walk','opt'],
+      items:[
+        {t:'stop', kind:'h', time:'8:45 AM', name:'Check out', q:HOTEL, note:'Leave your bags at the front desk.'},
+        {t:'leg', mode:'m2', time:'9:00 AM', text:'Green line M2 from Centrale to Lanza: 4 stops, direction Abbiategrasso or Assago.', dir:gmD(HOTEL, 'Castello Sforzesco, Milano', 'transit')},
+        {t:'stop', n:1, time:'9:15 AM', name:'Castello Sforzesco', q:'Castello Sforzesco, Milano', note:'The 15th-century castle of the Sforza dukes. The courtyards are free and open early.'},
+        {t:'leg', mode:'walk', text:'Walk through the park, about 15 minutes', dir:gmD('Castello Sforzesco, Milano', 'Arco della Pace, Milano', 'walking')},
+        {t:'stop', n:2, time:'10:00 AM', name:'Parco Sempione and Arco della Pace', q:'Arco della Pace, Milano', note:'Milan’s central park, ending at the triumphal arch begun under Napoleon.'},
+        {t:'leg', mode:'m2', time:'10:45 AM', text:'Walk 10 minutes to Cadorna, then green line M2 to Centrale: 5 stops, direction Gessate or Cologno Nord.', dir:gmD('Arco della Pace, Milano', HOTEL, 'transit')},
+        {t:'stop', kind:'h', time:'11:15 AM', name:'Pick up your bags', q:HOTEL},
+        {t:'leg', mode:'walk', text:'5-minute walk', dir:gmD(HOTEL, 'Milano Centrale', 'walking')},
+        {t:'stop', n:3, time:'11:30 AM', name:'Milano Centrale', q:'Milano Centrale', note:'Give yourselves time: the station is huge, and platforms appear on the departures board only shortly before each train leaves.'}
+      ],
+      options:[
+        {name:'The Last Supper', q:'Cenacolo Vinciano, Milano', note:'Only if you already have tickets, since they sell out weeks ahead. Santa Maria delle Grazie is a few minutes’ walk from Cadorna, so an 8:30 or 9:00 AM slot fits before the castle.'},
+        {name:'An easy morning in Porta Nuova', q:'Piazza Gae Aulenti, Milano', note:'No metro needed: walk 10–15 minutes from the hotel to Piazza Gae Aulenti, the Bosco Verticale towers and the Biblioteca degli Alberi park.'}
+      ]
+    }
+  };
+
+  var LEGEND = {
+    m3:'<svg width="28" height="10" aria-hidden="true"><line x1="3" y1="5" x2="25" y2="5" stroke="var(--m3)" stroke-width="6" stroke-linecap="round"/></svg>Yellow line M3',
+    m2:'<svg width="28" height="10" aria-hidden="true"><line x1="3" y1="5" x2="25" y2="5" stroke="var(--m2)" stroke-width="6" stroke-linecap="round"/></svg>Green line M2',
+    walk:'<svg width="28" height="10" aria-hidden="true"><line x1="3" y1="5" x2="25" y2="5" stroke="var(--ink)" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 7"/></svg>On foot',
+    red:'<svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="var(--campari)"/></svg>Dinner and after',
+    opt:'<svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="3 2.5"/></svg>Other ideas'
+  };
+
+  function label(x, y, lp, r, text, cls){
+    var d = r + 10, ax = x, ay = y, a = 'middle';
+    if (lp === 'e') { ax = x + d; a = 'start'; }
+    else if (lp === 'w') { ax = x - d; a = 'end'; }
+    else if (lp === 'n') { ay = y - d - 12; }
+    else if (lp === 's') { ay = y + d + 12; }
+    return '<text class="' + cls + '" x="' + ax.toFixed(1) + '" y="' + ay.toFixed(1) + '" text-anchor="' + a + '" dy="0.35em">' + text + '</text>';
+  }
+
+  function buildMap(day){
+    var K = Math.cos(45.475 * Math.PI / 180);
+    var bp = day.bounds.map(function(k){ return P[k]; });
+    var xs = bp.map(function(p){ return p[1] * K; });
+    var ys = bp.map(function(p){ return -p[0]; });
+    var minX = Math.min.apply(null, xs), maxX = Math.max.apply(null, xs);
+    var minY = Math.min.apply(null, ys), maxY = Math.max.apply(null, ys);
+    var W = 1000, pd = day.pad;
+    var s = (W - pd.l - pd.r) / (maxX - minX);
+    var H = Math.round((maxY - minY) * s + pd.t + pd.b);
+    function pr(k){
+      var p = Array.isArray(k) ? k : P[k];
+      return [(p[1] * K - minX) * s + pd.l, (-p[0] - minY) * s + pd.t];
+    }
+    function path(keys){
+      return keys.map(function(k, i){
+        var c = pr(k);
+        return (i ? 'L' : 'M') + c[0].toFixed(1) + ' ' + c[1].toFixed(1);
+      }).join(' ');
+    }
+    var g = '', labels = '';
+    g += '<path class="park" d="' + path(PARK) + ' Z"/>';
+    g += '<path class="base m2" d="' + path(M2) + '"/>';
+    g += '<path class="base m3" d="' + path(M3) + '"/>';
+    day.routes.forEach(function(r){
+      var cls = r.mode === 'm2' ? 'route m2' : r.mode === 'm3' ? 'route m3' : r.mode;
+      g += '<path class="' + cls + '" d="' + path(r.pts) + '"/>';
+    });
+    var seen = {};
+    M2.concat(M3).forEach(function(k){
+      if (k === 'duomo' || seen[k]) return;
+      seen[k] = true;
+      var c = pr(k);
+      var line = k === 'centraleM' ? 'x' : (M2.indexOf(k) > -1 ? 'm2' : 'm3');
+      var board = day.board.indexOf(k) > -1;
+      g += '<circle class="' + (board ? 'stb ' : 'st ') + line + '" cx="' + c[0].toFixed(1) + '" cy="' + c[1].toFixed(1) + '" r="' + (board ? 13 : 8) + '"/>';
+    });
+    Object.keys(day.stations).forEach(function(k){
+      var o = day.stations[k], c = pr(k), board = day.board.indexOf(k) > -1;
+      labels += label(c[0], c[1], o.lp, board ? 13 : 8, o.name, board ? 'lbl' : 'slbl');
+    });
+    day.markers.forEach(function(m){
+      var c = pr(m.at), x = c[0], y = c[1], r = 24, cls = 'lbl';
+      if (m.kind === 'hotel') {
+        g += '<rect class="mk-h" x="' + (x - 22).toFixed(1) + '" y="' + (y - 22).toFixed(1) + '" width="44" height="44" rx="11"/>';
+        g += '<text class="mk-hn" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" dy="0.35em">H</text>';
+      } else if (m.kind === 'opt') {
+        r = 17;
+        g += '<circle class="mk-opt" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="17"/>';
+      } else {
+        var red = m.kind === 'red';
+        r = red ? 21 : 24;
+        if (red) cls = 'lbl red';
+        g += '<circle class="' + (red ? 'mk-red' : 'mk') + '" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + r + '"/>';
+        g += '<text class="mk-n' + (red ? ' on-red' : '') + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" dy="0.35em">' + m.n + '</text>';
+      }
+      labels += label(x, y, m.lp, r, m.label, cls);
+    });
+    return {W:W, H:H, svg:g + labels};
+  }
+
+  function renderItem(it){
+    if (it.t === 'stop') {
+      var kind = it.kind === 'h' ? 'h' : it.kind === 'red' ? 'red' : '';
+      return '<li class="stop"><div class="rail"><span class="mk-t ' + kind + '" aria-hidden="true">' + (it.kind === 'h' ? 'H' : it.n) + '</span></div>' +
+        '<div class="body">' + (it.time ? '<p class="time">' + it.time + '</p>' : '') +
+        '<h3><a href="' + attr(gmS(it.q)) + '" target="_blank" rel="noopener">' + it.name + '</a></h3>' +
+        (it.note ? '<p class="note">' + it.note + '</p>' : '') + (it.extra || '') + '</div></li>';
+    }
+    var badge = it.mode === 'm2' ? '<span class="badge m2">M2</span>' :
+                it.mode === 'm3' ? '<span class="badge m3">M3</span>' :
+                it.mode === 'taxi' ? '<span class="badge taxi">Taxi</span>' : '';
+    return '<li class="leg ' + it.mode + '"><div class="rail"></div><div class="body">' +
+      '<p class="how">' + badge + (it.time ? '<strong>' + it.time + '</strong> ' : '') + it.text + '</p>' +
+      (it.dir ? '<a class="dir" href="' + attr(it.dir) + '" target="_blank" rel="noopener">Directions in Google Maps</a>' : '') +
+      '</div></li>';
+  }
+
+  function renderOptions(list){
+    if (!list) return '';
+    return '<div class="options"><h3>Two other ways to spend the morning</h3>' + list.map(function(o){
+      return '<div class="opt"><span class="ring" aria-hidden="true"></span><div>' +
+        '<h4><a href="' + attr(gmS(o.q)) + '" target="_blank" rel="noopener">' + o.name + '</a></h4>' +
+        '<p>' + o.note + '</p></div></div>';
+    }).join('') + '</div>';
+  }
+
+  var mapEl = document.getElementById('map');
+  var tl = document.getElementById('timeline');
+  var optEl = document.getElementById('options');
+  var legEl = document.getElementById('legend');
+  var choice = document.getElementById('choice');
+  var vnote = document.getElementById('vnote');
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var vbtns = Array.prototype.slice.call(document.querySelectorAll('.vbtn'));
+  var lastWed = 'dec-2';
+
+  function current(){
+    var h = (location.hash || '').replace('#', '');
+    return DAYS[h] ? h : 'dec-2';
+  }
+
+  function render(){
+    var key = current(), day = DAYS[key];
+    if (day.tab === 'dec-2') lastWed = key;
+    tabs.forEach(function(t){
+      var on = t.getAttribute('data-tab') === day.tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+    });
+    choice.hidden = day.tab !== 'dec-2';
+    vbtns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-key') === key ? 'true' : 'false'); });
+    vnote.textContent = day.vnote || '';
+    var m = buildMap(day);
+    mapEl.setAttribute('viewBox', '0 0 ' + m.W + ' ' + m.H);
+    mapEl.setAttribute('aria-label', day.aria);
+    mapEl.innerHTML = m.svg;
+    legEl.innerHTML = day.legend.map(function(k){ return '<li>' + LEGEND[k] + '</li>'; }).join('');
+    tl.innerHTML = day.items.map(renderItem).join('');
+    optEl.innerHTML = renderOptions(day.options);
+  }
+
+  function go(key){
+    if (current() !== key) location.hash = key; else render();
+  }
+
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){
+      var tab = t.getAttribute('data-tab');
+      if (DAYS[current()].tab === tab) return;
+      go(tab === 'dec-2' ? lastWed : tab);
+    });
+    t.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        var next = tabs[(i + 1) % tabs.length];
+        next.focus();
+        next.click();
+      }
+    });
+  });
+  vbtns.forEach(function(b){
+    b.addEventListener('click', function(){ go(b.getAttribute('data-key')); });
+  });
+  window.addEventListener('hashchange', render);
+  render();
+})();
+</script>
+</body>
+</html>
